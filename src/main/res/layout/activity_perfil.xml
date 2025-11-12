@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_borde_celeste"
+    android:padding="24dp">
+
+    <!-- Título principal -->
+    <TextView
+        android:id="@+id/tvTituloPerfil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Perfil del Usuario"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#042D2B"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <!-- Información del usuario -->
+    <LinearLayout
+        android:id="@+id/layoutDatosUsuario"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloPerfil"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:background="#F2F2F2"
+        android:padding="16dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 Nombre: Juan Pérez"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvRUT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🪪 RUT: 12.345.678-9"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvCargo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💼 Cargo: Operario"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📧 Correo: jperez@tresmontes.cl"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📱 Teléfono: +56 9 8888 7777"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:id="@+id/layoutBotones"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/layoutDatosUsuario"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnEditarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Editar Perfil"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CC9F0"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnCambiarContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cambiar Contraseña"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CC9F0"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cerrar Sesión"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0077B6" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
